@@ -1,0 +1,13 @@
+{
+  "orders": [
+    { "id": "9007199254740993", "amount": "19.90" },
+    { "id": "9007199254740995", "amount": "12.50" }
+  ],
+  "a/b": { "~tag": true },
+  "": "empty key",
+  "a.b": "literal dot",
+  "a": { "b": "nested b" },
+  "~1": "tilde and digit",
+  "01": "object key",
+  "颜色": ["蓝", "绿"]
+}
