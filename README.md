@@ -1,6 +1,6 @@
 # JSON Pointer examples in JavaScript
 
-[简体中文](#中文练习) · [Sample JSON](sample.json) · [Runnable checks](examples.cjs)
+[简体中文](#中文练习) · [Sample JSON](sample.json) · [Runnable checks](examples.cjs) · [Watch the 42-second walkthrough](https://youtu.be/4l6_RKrOb8Y)
 
 Which field does `/a/b` pick when a document contains **both** a nested key and a key named `a/b`? Try these 19 checks with Node.js 18 or newer. No package installation, network requests or account needed.
 
@@ -31,6 +31,8 @@ The last three commands print `"nested b"`, `true` and `"9007199254740995"` afte
 The exercise implements the plain string form of [RFC 6901](https://www.rfc-editor.org/rfc/rfc6901). It assumes unique object keys and data produced by parsing JSON. URI fragments such as `#/orders/1` and JSONPath expressions use different syntax.
 
 ## 中文练习
+
+[观看 42 秒英文演示](https://youtu.be/4l6_RKrOb8Y)。视频使用查看器内置的订单样例。下面的本地练习还包含空键和带点的键名。
 
 同一份 JSON 里同时有键名 `a/b`、键名 `a.b`，还有对象 `a` 下的字段 `b`。怎样准确告诉同事，你说的是哪一个？
 
